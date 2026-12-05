@@ -92,6 +92,18 @@
   }
 
   const ContactFormService = {
+    // Time-trap token from GET /api/contact. A failure resolves to null so
+    // the message still sends (the server only labels it, never drops it).
+    fetchToken(action) {
+      if (!action || action.trim() === "" || action === window.location.href) {
+        return Promise.resolve(null);
+      }
+      return fetch(action, { method: "GET", headers: { Accept: "application/json" }, cache: "no-store" })
+        .then((response) => (response.ok ? response.json() : null))
+        .then((data) => (data && data.token) || null)
+        .catch(() => null);
+    },
+
     send(formData, action) {
       if (action && action.trim() !== "" && action !== window.location.href) {
         return fetch(action, {
@@ -122,6 +134,8 @@
 
     forms.forEach(form => {
       const view = ContactFormView(form);
+      const action = form.getAttribute("action");
+      let tokenPromise = ContactFormService.fetchToken(action);
 
       form.addEventListener("submit", (event) => {
         event.preventDefault();
@@ -131,10 +145,10 @@
         const formData = Object.fromEntries(new FormData(form).entries());
         view.setBusy();
 
-        const action = form.getAttribute("action");
-
-        ContactFormService.send(formData, action)
+        tokenPromise
+          .then((token) => ContactFormService.send({ ...formData, token }, action))
           .then(() => {
+            tokenPromise = ContactFormService.fetchToken(action);
             view.showSuccess("Thanks for reaching out! I'll respond within one business day.");
             form.reset();
             setTimeout(() => {
