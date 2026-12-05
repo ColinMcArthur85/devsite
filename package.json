@@ -11,9 +11,9 @@
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
     "test:ci": "jest --ci --coverage --reporters=default --reporters=jest-junit",
-    "test:unit": "jest --testPathPattern='(src|functions)/.*\\.test\\.js$'",
-    "test:integration": "jest --testPathPattern='__tests__/integration'",
-    "test:security": "jest --testPathPattern='__tests__/security'",
+    "test:unit": "jest --testPathPatterns='(src|functions)/.*\\.test\\.js$'",
+    "test:integration": "jest --testPathPatterns='__tests__/integration'",
+    "test:security": "jest --testPathPatterns='__tests__/security'",
     "format": "prettier --write ."
   },
   "keywords": [],
