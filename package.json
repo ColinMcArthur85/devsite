@@ -15,6 +15,7 @@
     "test:integration": "jest --testPathPatterns='__tests__/integration'",
     "test:security": "jest --testPathPatterns='__tests__/security'",
     "facts": "node scripts/build_facts.js",
+    "resume-pdf": "node scripts/build_resume_pdf.js",
     "icons": "node scripts/build_sketch_frames.js",
     "format": "prettier --write ."
   },

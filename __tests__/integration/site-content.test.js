@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { buildFacts, OUTPUT_FILE, PAGES, SRC } = require("../../scripts/build_facts");
+const { HASH_FILE, resumeHash } = require("../../scripts/build_resume_pdf");
 
 const ROOT = path.join(__dirname, "../..");
 const read = (file) => fs.readFileSync(path.join(ROOT, file), "utf8");
@@ -10,6 +11,10 @@ const everything = [...Object.values(pages), shell, read("src/js/workspace/answe
 
 test("facts.json matches the pages (run npm run facts)", () => {
   expect(JSON.parse(fs.readFileSync(OUTPUT_FILE, "utf8"))).toEqual(buildFacts());
+});
+
+test("the résumé PDF was printed from the current page (run npm run resume-pdf)", () => {
+  expect(JSON.parse(fs.readFileSync(HASH_FILE, "utf8")).page).toBe(resumeHash());
 });
 
 test.each(["675", "71K", "148-file", "148 test", "503 A2P", "503 carrier", "1,447", "Built an MCP", "Platform MCP", "121/mo", "38.9", "96 escalations", "Calendly", "book a call"])(

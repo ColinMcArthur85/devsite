@@ -48,6 +48,7 @@ Written answers in `src/js/workspace/answers.js` cover the common questions and 
 
 - Turn it on in Cloudflare: Pages > Settings > Bindings > Workers AI, with the variable name `AI`.
 - After changing page text, run `npm run facts`. A test fails if you forget.
+- After changing the résumé page, also run `npm run resume-pdf` (needs Chrome) to reprint the download. A test fails if you forget.
 
 ## 🛡️ Security Features
 
