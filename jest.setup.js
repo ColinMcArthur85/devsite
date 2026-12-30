@@ -5,6 +5,9 @@
  * for browser APIs that aren't available in jsdom.
  */
 
+// API tests run in the Node environment, which has no window
+if (typeof window === "undefined") globalThis.window = globalThis;
+
 // Mock localStorage
 const localStorageMock = {
   getItem: jest.fn(),

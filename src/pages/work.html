@@ -1,0 +1,126 @@
+<!--workspace {
+  "title": "Work | Colin McArthur",
+  "description": "AI work running in a real business: a ticket investigator, a help center overhaul, a ticket-to-ship pipeline and AI onboarding replies.",
+  "path": "/pages/work",
+  "file": "work",
+  "page": "work"
+}-->
+<header class="page-head">
+  <p class="eyebrow">Build log</p>
+  <h1>AI work running in a real business</h1>
+  <p id="work-intro" data-fact="How the work gets made">Each one started as a real support problem. I designed the fix, directed AI agents to build it, and checked it before it went live.</p>
+</header>
+
+<section class="case" id="nerdlock-ohms" data-section-file="nerdlock.exe">
+  <h2>Nerdlock Ohms: AI ticket investigator</h2>
+  <p class="big"><strong>300+</strong> support cases</p>
+  <h3>Problem</h3>
+  <p id="ohms-problem" data-fact="Nerdlock Ohms ticket agent, the problem">Tricky tickets meant hours of digging through account records, the database, logs and code by hand, and a guess could reach a customer.</p>
+  <h3>What I built</h3>
+  <p id="ohms-built" data-fact="Nerdlock Ohms ticket agent, what Colin built">A read-only agent that works through eight investigation steps and writes a sourced case file, labelling every finding by how strong the evidence is. Designed by me, built with Claude Code.</p>
+  <h3>Result</h3>
+  <p id="ohms-result" data-fact="Nerdlock Ohms ticket agent, the result">300+ support cases investigated since July 2026.</p>
+  <h3 class="visually-hidden">Steps</h3>
+  <ol class="flow">
+    <li>Ticket</li>
+    <li>Agent pulls account · database · logs · code</li>
+    <li>Findings labelled by evidence strength</li>
+    <li>Case file</li>
+    <li class="check" data-me>I review</li>
+    <li>Reply to customer</li>
+  </ol>
+  <ul class="stack">
+    <li>Agents</li>
+    <li>Claude Code</li>
+    <li>Evidence labels</li>
+  </ul>
+</section>
+
+<section class="case" id="help-center" data-section-file="helpdocs.exe">
+  <h2>Help center and AI how-to videos</h2>
+  <div class="bars">
+    <p><span class="bar old"></span><strong>400+</strong> minutes of old video</p>
+    <p><span class="bar new"></span><strong>58</strong> minutes of new video</p>
+  </div>
+  <h3>Problem</h3>
+  <p id="help-problem" data-fact="Help center and videos, the problem">503 help articles across two products, many out of step with the app, and 31 old videos that ran over 400 minutes.</p>
+  <h3>What I built</h3>
+  <p id="help-built" data-fact="Help center and videos, what Colin built">An audit-and-rewrite flow in Claude Code that checked each article against the live app, plus a pipeline that turns app screens and a script into narrated, captioned videos with zooms and highlights. I designed and directed both and set the standards.</p>
+  <h3>Result</h3>
+  <p id="help-result" data-fact="Help center and videos, the result">In one week (Dec 22 to 29, 2026), 257 articles rewritten, 45 added and 20 retired. 29 videos (58 minutes) made in about 24 hours.</p>
+  <h3>Articles, step by step</h3>
+  <ol class="flow">
+    <li>Article</li>
+    <li>Check against live app</li>
+    <li>Rewrite / add / retire</li>
+    <li class="check" data-me>I approve</li>
+    <li>Publish</li>
+    <li>Link, image and caption checks</li>
+  </ol>
+  <h3>Videos, step by step</h3>
+  <ol class="flow">
+    <li>Script + app screens</li>
+    <li>Narration, captions, zooms</li>
+    <li class="check">Check against my video standard</li>
+    <li>Publish</li>
+  </ol>
+  <ul class="stack">
+    <li>Claude Code</li>
+    <li>Docs</li>
+    <li>Video pipeline</li>
+  </ul>
+</section>
+
+<section class="case" id="ticket-to-ship" data-section-file="shipit.bat">
+  <h2>Ticket-to-ship pipeline</h2>
+  <p class="big"><strong>200+</strong> replies drafted</p>
+  <h3>Problem</h3>
+  <p id="ship-problem" data-fact="Ticket-to-ship pipeline, the problem">A fix took many hand-offs: investigate, branch, test, review, reply, and write it up so it doesn't happen again.</p>
+  <h3>What I built</h3>
+  <p id="ship-built" data-fact="Ticket-to-ship pipeline, what Colin built">One AI-assisted flow from investigation to fix branch, QA, staged testing, review and close-out. A sweep after each ticket turns closed cases into help-center lessons that I approve.</p>
+  <h3>Result</h3>
+  <p id="ship-result" data-fact="Ticket-to-ship pipeline, the result">200+ customer replies drafted since November 2026, 115+ of them grounded in help articles. Backed by a 171-file regression test suite.</p>
+  <h3 class="visually-hidden">Steps</h3>
+  <ol class="flow">
+    <li>Ticket</li>
+    <li>Investigate</li>
+    <li>Fix branch</li>
+    <li>QA + staged test</li>
+    <li class="check" id="founder-review" data-fact="Who reviews and merges code">Founder review and merge</li>
+    <li>Close-out</li>
+    <li>Help-center lesson</li>
+    <li class="check" data-me>I approve</li>
+  </ol>
+  <ul class="stack">
+    <li>Agents</li>
+    <li>QA</li>
+    <li>Spec-driven development</li>
+  </ul>
+</section>
+
+<section class="case" id="onboarding-replies" data-section-file="onboard.exe">
+  <h2>AI onboarding replies</h2>
+  <p class="big"><strong>100+</strong> drafts</p>
+  <h3>Problem</h3>
+  <p id="onboard-problem" data-fact="AI onboarding replies, the problem">New customers answer a Setup Guide, and those answers deserve a real reply, not a template.</p>
+  <h3>What I built</h3>
+  <p id="onboard-built" data-fact="AI onboarding replies, what Colin built">An LLM reads their answers and drafts a personal reply grounded in the help center (through the elev.io API), saved in Freshdesk. A person reviews every draft before it sends.</p>
+  <h3>Result</h3>
+  <p id="onboard-result" data-fact="AI onboarding replies, the result">100+ drafts since the October 2026 launch, one on every Setup Guide ticket.</p>
+  <h3 class="visually-hidden">Steps</h3>
+  <ol class="flow">
+    <li>Setup Guide answers</li>
+    <li>LLM + help center (elev.io)</li>
+    <li>Draft in Freshdesk</li>
+    <li class="check">Person reviews</li>
+    <li>Sent</li>
+  </ol>
+  <ul class="stack">
+    <li>LLM</li>
+    <li>RAG</li>
+    <li>Freshdesk</li>
+    <li>Retention</li>
+  </ul>
+</section>
+
+<p>More detail in my <a href="/pages/resume">résumé</a>. Code on <a href="https://github.com/ColinMcArthur85">GitHub</a>.</p>

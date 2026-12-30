@@ -1,6 +1,6 @@
 # Devsite
 
-A modern developer portfolio site built with Vite, Tailwind CSS v4, and Cloudflare Pages.
+Colin McArthur's site: a chat workspace over plain HTML pages, built with Vite and Cloudflare Pages.
 
 ## 🚀 Getting Started
 
@@ -17,7 +17,10 @@ npm run build
 
 ## 📂 Project Structure
 
-- `src/` – Source components, views, state management, and styles.
+- `src/index.html`, `src/pages/` – The page text. `scripts/workspace_shell.mjs` wraps each one in `src/workspace/shell.html`.
+- `src/js/workspace/` – Page switching, chat, written answers and DOS commands.
+- `src/js/colin/` – Avaguitar, his closet and guitar picks.
+- `src/data/facts.json` – What the chat may answer from. Generated from the pages.
 - `functions/` – Cloudflare Pages Functions (API handlers).
 - `__tests__/` – Integration and Security test suites.
 - `dist/` – Production build output (generated).
@@ -39,24 +42,23 @@ npm run test:security     # Security/XSS/API tests
 npm run test:coverage     # Generate coverage report
 ```
 
-Comprehensive tests cover:
+## 💬 Chat
 
-- **Sanitization Utilities**: 47+ tests for XSS prevention.
-- **API Security**: 24+ tests for Unsplash API hardening.
-- **Core State**: 24+ tests for filter state management.
-- **UI Components**: 25+ tests for buttons and badges.
-- **View Layer**: 38+ tests for Filter and Results views.
+Written answers in `src/js/workspace/answers.js` cover the common questions and need no setup. Other questions go to `functions/api/ask.js`, which uses Cloudflare Workers AI and drops any answer it can't match to a fact.
+
+- Turn it on in Cloudflare: Pages > Settings > Bindings > Workers AI, with the variable name `AI`.
+- After changing page text, run `npm run facts`. A test fails if you forget.
 
 ## 🛡️ Security Features
 
 - **XSS Prevention**: Centralized sanitization utilities (`src/js/utils/sanitize.js`).
-- **API Hardening**: Input validation, rate limiting, and environment-aware CORS for Unsplash proxy.
+- **API Hardening**: Same-origin checks, input limits and spam scoring on the contact form, and a daily question limit on the chat.
 - **Security Headers**: CSP, X-Frame-Options, HSTS, and Permissions-Policy configured via `public/_headers`.
 - **Automated Audits**: Weekly Dependabot updates and GitHub Actions security workflows.
 
 ## 🛠️ Tech Stack
 
-- **Styling**: Tailwind CSS v4
+- **Styling**: Plain CSS (`src/styles/workspace.css`)
 - **Bundler**: Vite
 - **Deployment**: Cloudflare Pages
 - **Testing**: Jest & JSDOM

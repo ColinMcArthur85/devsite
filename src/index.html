@@ -1,727 +1,98 @@
-<!doctype html>
-<html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0070f3" />
-    <meta name="description" content="Remote engineer in BC, Canada. 6.5 years of async SaaS support engineering, 675 production commits in 2026, and AI agents that automate support investigation." />
-    <link rel="preload" as="image" type="image/webp" href="./assets/images/sprites/base.webp" />
-    <link rel="stylesheet" href="./styles/tailwind.css" />
-    <link rel="stylesheet" href="./styles/avatar.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Fira+Code:wght@400;700&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Fira+Code:wght@400;700&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Fira+Code:wght@400;700&display=swap" /></noscript>
-    <title>Colin McArthur | Async Forward-Deployed Engineer &amp; AI Support Automation</title>
-    <link rel="canonical" href="https://colinmcarthur.com/" />
-    <meta property="og:title" content="Colin McArthur | Async Forward-Deployed Engineer &amp; AI Support Automation" />
-    <meta property="og:description" content="Remote engineer in BC, Canada. 6.5 years of async SaaS support engineering, 675 production commits in 2026, and AI agents that automate support investigation." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://colinmcarthur.com/" />
-    <meta property="og:image" content="https://colinmcarthur.com/assets/images/hero/hero-image-01.png" />
-    <meta property="og:site_name" content="Colin McArthur" />
-    <meta property="og:locale" content="en_US" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Colin McArthur | Async Forward-Deployed Engineer &amp; AI Support Automation" />
-    <meta name="twitter:description" content="Remote engineer in BC, Canada. 6.5 years of async SaaS support engineering, 675 production commits in 2026, and AI agents that automate support investigation." />
-    <meta name="twitter:image" content="https://colinmcarthur.com/assets/images/hero/hero-image-01.png" />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Colin McArthur",
-      "url": "https://colinmcarthur.com/",
-      "description": "Remote engineer in BC, Canada. 6.5 years of async SaaS support engineering, 675 production commits in 2026, and AI agents that automate support investigation."
-    }
-    </script>
-    <script type="application/ld+json">
+<!--workspace {
+  "title": "Colin McArthur | Forward-Deployed AI Engineer",
+  "description": "I put AI agents to work inside a live SaaS business: support, help docs, video and code. Remote, async, Okanagan BC.",
+  "path": "/",
+  "file": "readme.txt",
+  "page": "home",
+  "schema": [
+    { "@context": "https://schema.org", "@type": "WebSite", "name": "Colin McArthur", "url": "https://colinmcarthur.com/", "description": "I put AI agents to work inside a live SaaS business: support, help docs, video and code. Remote, async, Okanagan BC." },
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Colin McArthur",
       "url": "https://colinmcarthur.com/",
-      "jobTitle": "Async Forward-Deployed Engineer",
+      "jobTitle": "Forward-Deployed AI Engineer",
       "email": "hello@colinmcarthur.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressRegion": "BC",
-        "addressCountry": "Canada"
-      },
-      "sameAs": [
-        "https://github.com/ColinMcArthur85",
-        "https://www.linkedin.com/in/colin-mcarthur-331a5834a/"
-      ]
+      "address": { "@type": "PostalAddress", "addressRegion": "BC", "addressCountry": "Canada" },
+      "sameAs": ["https://github.com/ColinMcArthur85", "https://www.linkedin.com/in/colin-mcarthur-331a5834a/"]
     }
-    </script>
-  </head>
+  ]
+}-->
+<header class="page-head">
+  <h1>Colin McArthur</h1>
+  <p class="lead">Forward-Deployed AI Engineer</p>
+  <p id="the-job" data-fact="What Colin does">Anyone can get AI to write code now. The hard part is knowing what to point it at, checking what comes back, and running it every day without breaking things for real customers. That's my job, and I do it all in writing.</p>
+  <p class="actions"><a class="btn" href="/pages/work">See the work</a> <a class="btn-line" href="mailto:hello@colinmcarthur.com">Email me</a></p>
+</header>
 
-  <body class="bg-light-background text-light-text font-sans transition-colors duration-300 dark:bg-dark-background dark:text-white">
-    <!-- Skip to main content link for accessibility -->
-    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-white focus:text-gray-900 focus:px-4 focus:py-2 focus:rounded focus:shadow-lg">Skip to main content</a>
+<ul class="stats">
+  <li><strong>300+</strong> support cases investigated by my AI agent since July 2026</li>
+  <li><strong>503</strong> help articles audited in one week with Claude Code</li>
+  <li><strong>400 → 58</strong> minutes of how-to video, rebuilt with AI in about a day</li>
+  <li id="commits" data-fact="Commits"><strong>733</strong> production commits in 2026, built with Claude Code and Antigravity</li>
+</ul>
 
-    <!-- Light mode background gradients (softer, warmer tones) -->
-    <div class="pointer-events-none fixed inset-0 -z-10 transition-opacity duration-500 dark:opacity-0">
-      <div class="absolute inset-0 bg-light-background"></div>
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(59,130,246,0.08),transparent_50%)]"></div>
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(121,40,202,0.06),transparent_50%)]"></div>
-    </div>
+<section>
+  <h2>How I work <sketch-sprite icon="metronome" size="44"></sketch-sprite></h2>
+  <h3>Find the real problem</h3>
+  <p id="find-problem" data-fact="How Colin works">I read the ticket, the code, the database and the logs before anything gets built.</p>
+  <h3>Point AI at it, then check</h3>
+  <p id="point-and-check" data-fact="How Colin works with AI">I write the spec, agents build it, and I review every piece before it reaches a customer.</p>
+  <h3>Automate the repeat work</h3>
+  <p id="automate" data-fact="What Colin automates">If I investigate something twice, an agent does it the third time.</p>
+</section>
 
-    <!-- Dark mode background gradients -->
-    <div class="pointer-events-none fixed inset-0 -z-10 opacity-0 transition-opacity duration-500 dark:opacity-100">
-      <div class="absolute inset-0 bg-linear-to-br from-primary/10 via-transparent to-secondary/10"></div>
-    </div>
+<section>
+  <h2>Selected work</h2>
+  <ul class="cards">
+    <li>
+      <a href="/pages/work#nerdlock-ohms"><strong>Nerdlock Ohms</strong><span>An AI agent that investigates support tickets and labels every finding by strength of evidence.</span><em>300+ cases</em></a>
+    </li>
+    <li>
+      <a href="/pages/work#help-center"><strong>Help center + AI videos</strong><span>Every help article checked against the live app, and old videos rebuilt by an AI pipeline.</span><em>503 articles · 400 → 58 min</em></a>
+    </li>
+    <li>
+      <a href="/pages/work#ticket-to-ship"><strong>Ticket-to-ship pipeline</strong><span>One AI-assisted flow from investigation to fix, test, review and close-out.</span><em>200+ replies drafted</em></a>
+    </li>
+    <li>
+      <a href="/pages/work#onboarding-replies"><strong>AI onboarding replies</strong><span>New customers get a personal reply drafted from the help center, checked by a person.</span><em>100+ drafts</em></a>
+    </li>
+  </ul>
+</section>
 
-    <!-- Header loaded via JS -->
-    <div id="menu-container" style="min-height: clamp(5.75rem, 8vw, 6.75rem); display: block"></div>
+<section>
+  <h2>About me <sketch-sprite icon="guitar" size="44"></sketch-sprite></h2>
+  <p id="self-taught" data-fact="Background">Self-taught. I started in customer support at AttractWell and GetOiling in 2020 and never stopped following problems to their source. Now I point AI at those problems and check what ships. I work async on purpose, from BC's Okanagan.</p>
+  <ul class="stack">
+    <li>Claude Code</li>
+    <li>Antigravity</li>
+    <li>MCP</li>
+    <li>Agent design</li>
+    <li>RAG</li>
+    <li>Freshdesk</li>
+    <li>Jira</li>
+    <li>Twilio</li>
+    <li>DNS &amp; email deliverability</li>
+    <li>PHP, JS and SQL I read and review</li>
+  </ul>
+</section>
 
-    <!-- Main Content -->
-    <main id="main-content">
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section relative overflow-hidden">
-      <div class="absolute inset-0 -z-10">
-        <div class="absolute left-1/2 -top-56 h-128 w-lg -translate-x-1/2 rounded-full bg-primary/20 blur-3xl sm:-top-72 dark:bg-primary/40"></div>
-        <div class="absolute -bottom-64 -right-40 h-112 w-md rounded-full bg-secondary/20 blur-3xl dark:bg-secondary/40"></div>
-        <div
-          class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(250,249,247,0.7),rgba(250,249,247,0))] dark:bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.2),rgba(15,23,42,0))]"
-        ></div>
-        <!-- Costly Signal: Interactive dot grid pattern (magnetic effect) -->
-        <div 
-          id="hero-dots"
-          class="absolute inset-0 opacity-[0.10] dark:opacity-[0.16] text-primary"
-          aria-hidden="true"
-        >
-          <canvas id="hero-dots-canvas" class="h-full w-full"></canvas>
-        </div>
-      </div>
-      <div class="container-wrapper relative z-10">
-        <div class="hero-grid items-start gap-16 lg:items-center">
-          <div class="flex flex-col gap-8 text-left">
-            <!-- <div class="inline-flex max-w-max items-center gap-3 rounded-full border border-white/40 bg-white/80 px-4 py-2 shadow-xl backdrop-blur-lg dark:border-white/10 dark:bg-white/10">
-              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-primary to-secondary text-sm font-semibold uppercase text-white shadow-lg">CM</span>
-              <p class="text-sm font-medium tracking-[0.35em] text-gray-600 dark:text-gray-300">Hyper-real presence</p>
-            </div> -->
-            <div class="relative">
-              <!-- Costly Signal: XL monospace initials as background visual element -->
-              <div 
-                class="pointer-events-none absolute -left-4 -top-8 select-none font-mono text-[12rem] font-bold leading-none text-primary/12 dark:text-primary/12 sm:text-[16rem] lg:-left-8 lg:-top-12 lg:text-[20rem]"
-                aria-hidden="true"
-              >CM</div>
-              <h1 class="hero-title relative text-left leading-tight text-gray-900 dark:text-white">
-                <span class="block text-balance text-4xl font-semibold sm:text-5xl md:text-6xl lg:text-7xl">Colin McArthur</span>
-                <span class="mt-4 block text-2xl font-light text-gray-700 dark:text-gray-300 md:text-3xl">Async Forward-Deployed Engineer</span>
-              </h1>
-              <p class="mt-6 max-w-xl text-lg leading-relaxed text-gray-700 dark:text-gray-300 md:text-xl">
-                I take a customer problem, trace it through the code, the data and the infrastructure, and ship the fix plus the AI tooling that keeps it from coming back. All in writing.
-              </p>
-            </div>
-            <div class="hero-actions flex flex-col gap-4 sm:flex-row">
-              <div data-button data-text="See what I've built" data-href="#builds" data-classes="btn btn-primary"></div>
-              <div data-button data-text="Get in touch" data-href="#contact" data-classes="btn btn-secondary"></div>
-            </div>
-            <div class="grid max-w-xl grid-cols-2 gap-4">
-              <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-                <p class="text-2xl font-semibold text-gray-900 dark:text-white">6.5 yrs</p>
-                <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">embedded with SaaS customers</p>
-              </div>
-              <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-                <p class="text-2xl font-semibold text-gray-900 dark:text-white">675</p>
-                <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">production commits in 2026</p>
-              </div>
-              <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-                <p class="text-2xl font-semibold text-gray-900 dark:text-white">100%</p>
-                <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">async: tickets, email, Slack</p>
-              </div>
-              <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-                <p class="text-2xl font-semibold text-gray-900 dark:text-white">503</p>
-                <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">A2P 10DLC registrations shipped</p>
-              </div>
-            </div>
-            <div class="rounded-3xl h-[250px] border border-light-border bg-light-surface shadow-2xl backdrop-blur-xl dark:border-white/10 dark:bg-white/10" data-terminal>
-              <div class="flex items-center space-x-2 border-b border-light-border-subtle bg-light-background-secondary px-4 py-3 dark:border-white/5 dark:bg-slate-900/60">
-                <span class="h-3 w-3 rounded-full bg-red-400"></span>
-                <span class="h-3 w-3 rounded-full bg-yellow-400"></span>
-                <span class="h-3 w-3 rounded-full bg-green-400"></span>
-              </div>
-              <div class="terminal-content flex flex-col items-start gap-3 px-6 py-6 font-mono text-sm text-gray-900 dark:text-white" data-terminal-content>
-                <span class="terminal__line text-emerald-500">colinmcarthur@dev ~/portfolio %</span>
-              </div>
-              <script type="application/json" data-terminal-config>
-                {
-                  "commands": [{ "text": "sudo ./init-portfolio.sh" }, { "text": "Loading Developer Profile...", "pause": 1600 }, { "text": "Welcome to my portfolio!" }]
-                }
-              </script>
-            </div>
-          </div>
-          <div class="relative mx-auto w-full max-w-lg">
-            <div class="absolute -left-16 top-12 h-64 w-64 rounded-full bg-primary/20 blur-3xl dark:bg-primary/40"></div>
-            <div class="absolute -right-10 bottom-0 h-52 w-52 rounded-full bg-secondary/20 blur-3xl dark:bg-secondary/40"></div>
-            <div
-              class="relative rounded-[40px] border border-light-border bg-linear-to-b from-light-background-elevated via-light-surface to-light-background-tertiary p-6 shadow-[0_40px_120px_rgba(15,23,42,0.25)] backdrop-blur-2xl dark:border-white/10 dark:from-slate-900/80 dark:via-slate-900/60 dark:to-slate-900/20"
-            >
-              <div class="relative aspect-4/5">
-                <div id="avatar-sprite" class="hyper-avatar" role="img" aria-label="Stylized hyper-real portrait of Colin McArthur rendered entirely with CSS and SVG">
-                  <div class="hyper-avatar__halo" aria-hidden="true"></div>
-                  <div class="hyper-avatar__sheen" aria-hidden="true"></div>
-                  <svg class="hyper-avatar__portrait" viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
-                    <defs>
-                      <radialGradient id="avatarGradientBg" cx="50%" cy="38%" r="74%">
-                        <stop offset="0%" stop-color="#1d2a48" stop-opacity="0.92" />
-                        <stop offset="48%" stop-color="#0f172a" stop-opacity="0.97" />
-                        <stop offset="100%" stop-color="#020617" stop-opacity="1" />
-                      </radialGradient>
-                      <radialGradient id="avatarHalo" cx="50%" cy="32%" r="58%">
-                        <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.85" />
-                        <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.35" />
-                        <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
-                      </radialGradient>
-                      <linearGradient id="avatarBody" x1="20%" y1="0%" x2="80%" y2="100%">
-                        <stop offset="0%" stop-color="#312e81" />
-                        <stop offset="60%" stop-color="#1e1b4b" />
-                        <stop offset="100%" stop-color="#020617" />
-                      </linearGradient>
-                      <linearGradient id="avatarRim" x1="0%" y1="50%" x2="100%" y2="50%">
-                        <stop offset="0%" stop-color="#22d3ee" />
-                        <stop offset="55%" stop-color="#6366f1" />
-                        <stop offset="100%" stop-color="#f472b6" />
-                      </linearGradient>
+<section>
+  <h2>At a glance</h2>
+  <dl class="glance">
+    <dt>Location</dt>
+    <dd id="location" data-fact="Location">Okanagan, BC, Canada · Pacific time</dd>
+    <dt>Working style</dt>
+    <dd id="working-style" data-fact="Working style">Remote, written and async</dd>
+    <dt>Tools</dt>
+    <dd id="tools" data-fact="Tools">Claude Code · Antigravity · MCP · Jira · Freshdesk</dd>
+    <dt>Open to</dt>
+    <dd id="open-to" data-fact="Roles Colin is open to">Forward-Deployed AI Engineer, AI implementation and AI support automation roles</dd>
+  </dl>
+</section>
 
-                      <!-- Face circle fill can stay if you want a warm tint behind the photo -->
-                      <linearGradient id="avatarFace" x1="28%" y1="10%" x2="78%" y2="90%">
-                        <stop offset="0%" stop-color="#fde68a" />
-                        <stop offset="48%" stop-color="#fbbf24" />
-                        <stop offset="100%" stop-color="#fb923c" />
-                      </linearGradient>
-
-                      <linearGradient id="avatarHair" x1="32%" y1="0%" x2="68%" y2="100%">
-                        <stop offset="0%" stop-color="#1f2937" />
-                        <stop offset="55%" stop-color="#0f172a" />
-                        <stop offset="100%" stop-color="#020617" />
-                      </linearGradient>
-                      <radialGradient id="avatarHighlight" cx="66%" cy="48%" r="22%">
-                        <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.95" />
-                        <stop offset="60%" stop-color="#fde68a" stop-opacity="0.32" />
-                        <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
-                      </radialGradient>
-
-                      <!-- NEW: clip path for the face image -->
-                      <clipPath id="faceClip">
-                        <circle cx="160" cy="188" r="88" />
-                      </clipPath>
-                    </defs>
-
-                    <rect width="320" height="400" fill="url(#avatarGradientBg)" />
-                    <ellipse cx="160" cy="146" rx="148" ry="140" fill="url(#avatarHalo)" opacity="0.82" />
-                    <ellipse cx="160" cy="330" rx="128" ry="72" fill="#1e1b4b" opacity="0.25" />
-                    <path d="M36 322c26-74 86-118 124-118s98 44 124 118v78H36z" fill="url(#avatarBody)" />
-                    <path d="M60 360c32-46 66-70 100-70s68 24 100 70v40H60z" fill="url(#avatarRim)" opacity="0.22" />
-
-                    <!-- Optional base color under the photo -->
-                    <circle cx="160" cy="188" r="88" fill="url(#avatarFace)" opacity="0.35" />
-
-                    <!-- NEW: embedded raster portrait, clipped to the face circle -->
-                    <g clip-path="url(#faceClip)" role="img" aria-label="Portrait photo of Colin McArthur">
-                      <image href="assets/images/sprites/base.webp" width="360" height="450" transform="translate(90 100) scale(0.38)" preserveAspectRatio="xMidYMid slice" />
-                      <!-- If you need finer control, swap x/y/width/height for a transform:
-         <image href="..." width="360" height="450" transform="translate(-20,-40) scale(0.9)"/> -->
-                    </g>
-
-                    <!-- Keep your decorative strokes/highlights -->
-                    <path d="M72 196Q118 60 160 60t88 112v52q-40-32-88-32t-88 32z" fill="url(#avatarHair)" opacity="0.0" />
-                    <path d="M94 240c14 34 40 56 66 56s52-22 66-56c-20 16-42 24-66 24s-46-8-66-24z" fill="#f59e0b" opacity="0.18" />
-                    <path d="M122 160c18-14 58-14 76 0-24-6-52-6-76 0z" fill="#f97316" opacity="0.25" />
-                    <circle cx="196" cy="204" r="30" fill="url(#avatarHighlight)" />
-                    <path d="M92 214c12 36 44 60 72 60 22 0 42-10 58-30" fill="none" stroke="url(#avatarRim)" stroke-width="6" stroke-linecap="round" opacity="0.78" />
-                    <ellipse cx="160" cy="192" rx="110" ry="126" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.22" stroke-dasharray="14 10" />
-                    <path d="M56 300c24-18 60-30 104-30s80 12 104 30" fill="none" stroke="url(#avatarRim)" stroke-width="2" stroke-opacity="0.3" stroke-dasharray="10 12" />
-                    <circle class="orb" cx="112" cy="188" r="12" fill="#fee2e2" opacity="0.24" />
-                    <circle class="orb" cx="224" cy="170" r="10" fill="#bfdbfe" opacity="0.3" />
-                    <circle class="orb" cx="120" cy="278" r="6" fill="#a855f7" opacity="0.6" />
-                    <circle class="orb" cx="218" cy="286" r="6" fill="#38bdf8" opacity="0.65" />
-                  </svg>
-                  <div class="hyper-avatar__grid" aria-hidden="true"></div>
-                  <div class="hyper-avatar__scanline" aria-hidden="true"></div>
-                  <div class="hyper-avatar__noise" aria-hidden="true"></div>
-                  <div class="hyper-avatar__orb" aria-hidden="true"></div>
-                </div>
-              </div>
-              <div class="mt-6 flex flex-col gap-3 rounded-2xl border border-light-border bg-light-surface p-5 shadow-lg backdrop-blur-lg dark:border-white/10 dark:bg-white/10">
-                <div class="flex items-center gap-3">
-                  <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary text-white shadow-lg">
-                    <svg class="boop icon-md" aria-hidden="true" focusable="false">
-                      <use href="./assets/icons/sprite.svg#wand-magic-sparkles"></use>
-                    </svg>
-                  </span>
-                  <div>
-                    <p class="text-sm font-semibold text-gray-900 dark:text-white">Who am I?</p>
-                    <p class="text-xs text-gray-500 dark:text-gray-400">Jack of all trades, master of none</p>
-                  </div>
-                </div>
-                <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-300">
-                  I didn’t go to school for this. I dont’t have a mentor. I messed up plenty, doubted myself even more, but I kept hammering away—brick by brick—because that’s how you build anything
-                  worth doing.
-                </p>
-                <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-300">
-                  Now I’m here: designing, coding, troubleshooting, and wiring up infrastructure. This site isn’t just a portfolio—it’s proof that it’s never too late to start.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Builds Section -->
-    <section id="builds" class="section relative overflow-hidden">
-      <div class="absolute inset-0 -z-10">
-        <div class="absolute -right-40 -top-24 h-72 w-72 rounded-full bg-primary/15 blur-3xl dark:bg-primary/30"></div>
-        <div class="absolute -left-32 -bottom-24 h-64 w-64 rounded-full bg-secondary/15 blur-3xl dark:bg-secondary/30"></div>
-      </div>
-      <div class="container-wrapper relative z-10">
-        <div class="mx-auto max-w-3xl text-center mb-10 lg:mb-14">
-          <h2 class="section-title text-4xl font-semibold text-gray-900 dark:text-white">Builds</h2>
-          <p class="section-subtitle text-lg text-gray-600 dark:text-gray-300">Shipped to production or running in daily support work.</p>
-        </div>
-
-        <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-12 lg:[&>*:last-child:nth-child(3n+1)]:col-start-2">
-          <!-- Builds rendered by builds-renderer.js from data/builds.json -->
-        </div>
-      </div>
-    </section>
-
-    <!-- How I Work Section (rendered from data/features.json) -->
-    <section id="features" class="section-alt relative overflow-hidden">
-      <div class="absolute inset-0 -z-10">
-        <div class="absolute -left-40 -top-24 h-72 w-72 rounded-full bg-primary/15 blur-3xl dark:bg-primary/30"></div>
-        <div class="absolute -right-32 -bottom-24 h-64 w-64 rounded-full bg-secondary/15 blur-3xl dark:bg-secondary/30"></div>
-      </div>
-      <div class="container-wrapper relative z-10">
-        <div class="mx-auto max-w-3xl text-center mb-10 lg:mb-14">
-          <h2 class="section-title text-4xl font-semibold text-gray-900 dark:text-white">How I work <sketch-sprite icon="metronome" size="56"></sketch-sprite></h2>
-        </div>
-
-        <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-12">
-          <!-- Features rendered by JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- By the Numbers Section -->
-    <section id="numbers" class="section relative overflow-hidden">
-      <div class="container-wrapper relative z-10">
-        <div class="mx-auto max-w-3xl text-center mb-10 lg:mb-14">
-          <h2 class="section-title text-4xl font-semibold text-gray-900 dark:text-white">By the numbers</h2>
-        </div>
-        <dl class="mx-auto grid max-w-5xl grid-cols-2 gap-4 lg:grid-cols-3 lg:gap-6">
-          <div class="rounded-2xl border border-light-border bg-light-surface p-6 flex flex-col-reverse shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-            <dt class="mt-1 text-sm text-gray-500 dark:text-gray-400">Tickets resolved, last 12 months</dt>
-            <dd class="text-3xl font-semibold text-gray-900 dark:text-white">1,447</dd>
-          </div>
-          <div class="rounded-2xl border border-light-border bg-light-surface p-6 flex flex-col-reverse shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-            <dt class="mt-1 text-sm text-gray-500 dark:text-gray-400">Written channels (0 calls)</dt>
-            <dd class="text-3xl font-semibold text-gray-900 dark:text-white">100%</dd>
-          </div>
-          <div class="rounded-2xl border border-light-border bg-light-surface p-6 flex flex-col-reverse shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-            <dt class="mt-1 text-sm text-gray-500 dark:text-gray-400">Production commits, 2026</dt>
-            <dd class="text-3xl font-semibold text-gray-900 dark:text-white">675</dd>
-          </div>
-          <div class="rounded-2xl border border-light-border bg-light-surface p-6 flex flex-col-reverse shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-            <dt class="mt-1 text-sm text-gray-500 dark:text-gray-400">Lines shipped, 2026</dt>
-            <dd class="text-3xl font-semibold text-gray-900 dark:text-white">+71K</dd>
-          </div>
-          <div class="rounded-2xl border border-light-border bg-light-surface p-6 flex flex-col-reverse shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-            <dt class="mt-1 text-sm text-gray-500 dark:text-gray-400">Engineering escalations with repro</dt>
-            <dd class="text-3xl font-semibold text-gray-900 dark:text-white">96</dd>
-          </div>
-          <div class="rounded-2xl border border-light-border bg-light-surface p-6 flex flex-col-reverse shadow-lg backdrop-blur-md dark:border-white/10 dark:bg-white/10">
-            <dt class="mt-1 text-sm text-gray-500 dark:text-gray-400">Tickets involving third-party vendors</dt>
-            <dd class="text-3xl font-semibold text-gray-900 dark:text-white">28%</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- About Section -->
-
-    <section id="about" class="section relative overflow-hidden">
-      <div class="absolute inset-0 -z-10">
-        <div class="absolute -left-48 top-24 h-72 w-72 rounded-full bg-primary/15 blur-3xl dark:bg-primary/25"></div>
-        <div class="absolute -right-40 -top-24 h-80 w-80 rounded-full bg-secondary/15 blur-3xl dark:bg-secondary/25"></div>
-      </div>
-
-      <div class="container-wrapper relative z-10">
-        <div class="grid grid-cols-1 gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
-          <!-- Left column -->
-          <div class="space-y-12 text-gray-900 dark:text-white flex flex-col">
-            <!-- Sprezzatura: offset accent line (breaks the rectangle) -->
-            <div class="flex items-center gap-4 mb-3">
-              <div class="h-1 w-12 rounded-full bg-linear-to-r from-primary to-secondary lg:w-16"></div>
-              <span class="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Who I Am</span>
-            </div>
-            <h2 class="section-title text-left text-4xl font-semibold">About Me <sketch-sprite icon="guitar" size="56"></sketch-sprite></h2>
-
-            <div class="secondary-card p-8">
-              <div class="space-y-6 text-lg leading-relaxed text-gray-700 dark:text-gray-200">
-                <p>
-                  I started in customer support at AttractWell and GetOiling in 2020 and never stopped following problems to their source. Today I diagnose issues across PHP, MySQL, DNS and
-                  third-party APIs, ship fixes through reviewed pull requests, and build AI agents that do the investigation work I used to do by hand.
-                </p>
-                <p>
-                  I work async on purpose. Written work leaves a trail, scales across time zones, and forces clear thinking, and over 1,400 tickets this year show it works. I’m based in BC’s Okanagan.
-                </p>
-              </div>
-              <div class="mt-8 pt-6 border-t border-light-border-subtle dark:border-white/5">
-                <div class="relative rounded-2xl border border-purple-500/30 bg-purple-500/5 p-6 shadow-[0_0_20px_rgba(168,85,247,0.1)] dark:bg-purple-950/10">
-                  <div class="absolute -right-8 -top-8 h-20 w-20 rounded-full bg-purple-500/10 blur-lg pointer-events-none"></div>
-                  <h4 class="text-base font-semibold text-purple-700 dark:text-purple-400 flex items-center gap-2">
-                    <svg class="h-5 w-5 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                    </svg>
-                    Interactive PHP Request Visualizer
-                  </h4>
-                  <p class="mt-2 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-                    Watch a simulated <code>GET /api/v1/projects</code> request travel through a custom Router, Security Middleware, Controllers, Models, and MySQL statements. Live in the browser.
-                  </p>
-                  <div class="mt-4">
-                    <a href="pages/showcase.html" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-purple-600 hover:text-purple-700 dark:text-purple-400 dark:hover:text-purple-300 transition-colors">
-                      Launch Visualizer
-                      <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right column -->
-          <div class="flex flex-col justify-end gap-6">
-            <div class="secondary-card p-6">
-              <h3 class="text-lg font-semibold text-gray-900 dark:text-white">At a glance</h3>
-              <dl class="mt-6 grid gap-4 text-sm text-gray-600 dark:text-gray-300">
-                <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-md backdrop-blur-sm dark:border-white/10 dark:bg-white/10">
-                  <dt class="text-xs uppercase tracking-[0.3em] text-gray-500 dark:text-gray-400">Location</dt>
-                  <dd class="mt-1 font-semibold text-gray-900 dark:text-white">Okanagan, BC, Canada · Pacific time</dd>
-                </div>
-                <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-md backdrop-blur-sm dark:border-white/10 dark:bg-white/10">
-                  <dt class="text-xs uppercase tracking-[0.3em] text-gray-500 dark:text-gray-400">Working style</dt>
-                  <dd class="mt-1 font-semibold text-gray-900 dark:text-white">Remote, written and async</dd>
-                </div>
-                <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-md backdrop-blur-sm dark:border-white/10 dark:bg-white/10">
-                  <dt class="text-xs uppercase tracking-[0.3em] text-gray-500 dark:text-gray-400">Stack</dt>
-                  <dd class="mt-1 font-semibold text-gray-900 dark:text-white">PHP · JavaScript · MySQL · Redis · Pest</dd>
-                </div>
-                <div class="rounded-2xl border border-light-border bg-light-surface p-4 shadow-md backdrop-blur-sm dark:border-white/10 dark:bg-white/10">
-                  <dt class="text-xs uppercase tracking-[0.3em] text-gray-500 dark:text-gray-400">Open to</dt>
-                  <dd class="mt-1 font-semibold text-gray-900 dark:text-white">AI support automation, support engineering and product engineering roles</dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-        </div>
-
-        <!-- Buttons: force them to always be last -->
-        <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:justify-center">
-          <div data-button data-text="Get in touch" data-href="#contact" data-classes="btn-primary"></div>
-          <div data-button data-text="Résumé" data-href="pages/resume.html" data-classes="btn-secondary"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section-alt">
-      <div class="container-wrapper">
-        <h2 class="section-title">Skills</h2>
-
-        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:mt-14 lg:grid-cols-6 lg:[&>*]:col-span-2 lg:[&>*:nth-child(4)]:col-start-2">
-          <div class="secondary-card p-6">
-            <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary text-white shadow-lg">
-                <svg class="boop icon-md" aria-hidden="true" focusable="false">
-                  <use href="./assets/icons/sprite.svg#laptop-code"></use>
-                </svg>
-              </span>
-              <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Engineering</h3>
-            </div>
-            <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">PHP</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">JavaScript</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">MySQL</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Redis</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Pest/PHPUnit</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Git</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Docker</li>
-            </ul>
-          </div>
-          <div class="secondary-card p-6">
-            <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary text-white shadow-lg">
-                <svg class="boop icon-md" aria-hidden="true" focusable="false">
-                  <use href="./assets/icons/sprite.svg#robot"></use>
-                </svg>
-              </span>
-              <h3 class="text-lg font-semibold text-gray-900 dark:text-white">AI</h3>
-            </div>
-            <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Agent and prompt design</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Multi-agent orchestration</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">MCP servers</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Claude Code</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">AI product features</li>
-            </ul>
-          </div>
-          <div class="secondary-card p-6">
-            <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary text-white shadow-lg">
-                <svg class="boop icon-md" aria-hidden="true" focusable="false">
-                  <use href="./assets/icons/sprite.svg#server"></use>
-                </svg>
-              </span>
-              <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Infrastructure</h3>
-            </div>
-            <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">DNS</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">SPF/DKIM/DMARC</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Mailgun</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Cloudflare</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Registrars</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">WAF/HAProxy diagnosis</li>
-            </ul>
-          </div>
-          <div class="secondary-card p-6">
-            <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary text-white shadow-lg">
-                <svg class="boop icon-md" aria-hidden="true" focusable="false">
-                  <use href="./assets/icons/sprite.svg#diagram-project"></use>
-                </svg>
-              </span>
-              <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Integrations</h3>
-            </div>
-            <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Twilio (A2P 10DLC)</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Stripe</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Braintree</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Zoom API</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Google/O365 calendars</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Freshdesk API</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Jira</li>
-            </ul>
-          </div>
-          <div class="secondary-card p-6">
-            <div class="flex items-center gap-3">
-              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary text-white shadow-lg">
-                <svg class="boop icon-md" aria-hidden="true" focusable="false">
-                  <use href="./assets/icons/sprite.svg#comment-dots"></use>
-                </svg>
-              </span>
-              <h3 class="text-lg font-semibold text-gray-900 dark:text-white">Working style</h3>
-            </div>
-            <ul class="mt-5 flex flex-wrap gap-2">
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Async-first</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Written communication</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Spec-driven development</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Root-cause diagnosis</li>
-                <li class="rounded-full border border-light-border bg-light-background-secondary px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">Regression testing</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section  id="contact" class="relative isolate overflow-hidden py-24">
-      <div class="absolute inset-0 -z-10">
-        <div class="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-primary/25 blur-3xl dark:bg-primary/40"></div>
-        <div class="absolute -bottom-32 -right-24 h-104 w-104 rounded-full bg-secondary/25 blur-3xl dark:bg-secondary/40"></div>
-        <div class="absolute inset-0 bg-linear-to-b from-light-background-secondary/80 via-light-background/40 to-transparent dark:from-slate-900/60 dark:via-slate-900/40 dark:to-transparent"></div>
-        <!-- Recurring Visual Motif: Subtle dot grid -->
-        <div 
-          class="absolute inset-0 opacity-[0.03] dark:opacity-[0.06]"
-          style="background-image: radial-gradient(circle, currentColor 1px, transparent 1px); background-size: 24px 24px;"
-          aria-hidden="true"
-        ></div>
-      </div>
-      <div class="container-wrapper relative z-10">
-        <div class="grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div class="space-y-8">
-            <div
-              class="inline-flex items-center gap-3 rounded-full border border-light-border bg-light-surface px-4 py-2 text-xs font-semibold uppercase tracking-[0.35em] text-slate-600 backdrop-blur-lg dark:border-white/10 dark:bg-white/10 dark:text-slate-200"
-            >
-              <span class="inline-flex h-2 w-2 rounded-full bg-linear-to-r from-primary to-secondary"></span>
-              Async by design
-            </div>
-            <h2 class="text-4xl font-semibold text-slate-900 dark:text-white sm:text-5xl">Get in touch <sketch-sprite icon="music-note" size="56"></sketch-sprite></h2>
-            <p class="max-w-xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
-              Open to remote roles in AI support automation, support engineering and product engineering, and to contract work on AI automation and email/SMS deliverability. Email me or use the form. No scheduling links: I work in writing.
-            </p>
-            <div class="grid gap-4 sm:grid-cols-2">
-              <div class="secondary-card p-6">
-                <div class="flex items-center gap-4">
-                  <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-br from-primary/20 to-secondary/20 text-primary shadow-lg">
-                    <svg class="icon text-lg boop" aria-hidden="true" focusable="false">
-                      <use href="./assets/icons/sprite.svg#envelope-open-text"></use>
-                    </svg>
-                  </span>
-                  <div>
-                    <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Email</p>
-                    <a href="mailto:hello@colinmcarthur.com" class="text-base font-medium text-slate-900 hover:text-primary dark:text-white">hello@colinmcarthur.com</a>
-                  </div>
-                </div>
-              </div>
-              <div class="secondary-card p-6">
-                <div class="flex items-center gap-4">
-                  <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-br from-primary/20 to-secondary/20 text-primary shadow-lg">
-                    <svg class="icon text-lg boop" aria-hidden="true" focusable="false">
-                      <use href="./assets/icons/sprite.svg#satellite-dish"></use>
-                    </svg>
-                  </span>
-                  <div>
-                    <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Availability</p>
-                    <p class="text-base font-medium text-slate-900 dark:text-white">Remote · Pacific time</p>
-                  </div>
-                </div>
-              </div>
-              <div class="secondary-card p-6 sm:col-span-2">
-                <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                  <div>
-                    <p class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Elsewhere</p>
-                    <p class="text-base font-medium text-slate-900 dark:text-white">Code on GitHub, résumé on LinkedIn</p>
-                  </div>
-                  <div class="flex gap-3">
-                    <a href="https://github.com/ColinMcArthur85" class="social-btn" aria-label="GitHub">
-                      <svg class="icon boop" aria-hidden="true" focusable="false">
-                        <use href="./assets/icons/sprite.svg#github"></use>
-                      </svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/colin-mcarthur-331a5834a/" class="social-btn" aria-label="LinkedIn">
-                      <svg class="icon boop" aria-hidden="true" focusable="false">
-                        <use href="./assets/icons/sprite.svg#linkedin"></use>
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div>
-            <form data-contact-form id="contactForm" action="/api/contact" method="post" class="secondary-card card-shadow flex flex-col gap-6 p-8">
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Contact form</p>
-                <h3 class="mt-2 text-2xl font-semibold text-slate-900 dark:text-white">Send me a message</h3>
-              </div>
-              <div class="space-y-2">
-                <label for="name" class="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Name</label>
-                <input type="text" name="name" id="name" required class="form-input" placeholder="Your name" />
-              </div>
-              <div class="space-y-2">
-                <label for="email" class="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Email</label>
-                <input type="email" name="email" id="email" required class="form-input" placeholder="you@example.com" />
-              </div>
-              <div class="space-y-2">
-                <label for="message" class="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">Message</label>
-                <textarea name="message" id="message" rows="5" required class="form-input" placeholder="The role, the project, or the problem"></textarea>
-              </div>
-              <div class="hidden" aria-hidden="true">
-                <label for="website">Leave this field empty</label>
-                <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" />
-              </div>
-              <p class="form-status" data-contact-status aria-live="polite"></p>
-              <div 
-                data-button 
-                data-text="Send Message" 
-                data-type="submit" 
-                data-classes="btn-primary w-full"
-                data-contact-submit
-                data-busy-label="Sending…"
-                data-success-label="Message sent!"
-                data-error-label="Try again"
-              ></div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="relative isolate overflow-hidden bg-slate-950 text-white">
-      <div class="absolute inset-0 -z-10">
-        <div class="absolute left-1/2 -top-24 h-128 w-lg -translate-x-1/2 rounded-full bg-primary/25 blur-3xl"></div>
-        <div class="absolute -bottom-40 -right-24 h-112 w-md rounded-full bg-secondary/25 blur-3xl"></div>
-        <div class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/80 to-transparent"></div>
-      </div>
-      <div class="container-wrapper relative z-10 py-16">
-        <div class="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
-          <div class="space-y-6">
-            <div class="flex items-center gap-4">
-              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-br from-primary via-indigo-500 to-secondary text-lg font-bold text-white shadow-lg">CM</span>
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-[0.35em] text-slate-300">Colin McArthur</p>
-                <!-- <p class="text-lg font-semibold">Hyper-real experiences engineered</p> -->
-              </div>
-            </div>
-            <p class="max-w-xl text-sm text-slate-300">
-              Async forward-deployed engineer. I trace customer problems through code, data and infrastructure, then ship the fix and the tooling that keeps it fixed.
-            </p>
-            <div class="flex flex-wrap gap-3">
-              <a
-                href="mailto:hello@colinmcarthur.com"
-                class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.3em] text-slate-200 transition-colors duration-300 hover:bg-white/20"
-              >
-                <svg class="icon boop" aria-hidden="true" focusable="false">
-                  <use href="./assets/icons/sprite.svg#paper-plane"></use>
-                </svg>
-                Email
-              </a>
-            </div>
-          </div>
-          <div class="grid gap-10 sm:grid-cols-2">
-            <div>
-              <h3 class="text-xs font-semibold uppercase tracking-[0.35em] text-slate-400">Explore</h3>
-              <ul class="mt-5 space-y-3 text-sm">
-                <li><a href="index.html" class="footer-link">Home</a></li>
-                <!-- <li><a href="pages/showcase.html" class="footer-link">Showcase</a></li> -->
-                <li><a href="pages/about.html" class="footer-link">About</a></li>
-                <li><a href="pages/skills.html" class="footer-link">Skills</a></li>
-                <li><a href="pages/projects.html" class="footer-link">Projects</a></li>
-                <li><a href="pages/resume.html" class="footer-link">Résumé</a></li>
-                <li><a href="pages/contact.html" class="footer-link">Contact</a></li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="text-xs font-semibold uppercase tracking-[0.35em] text-slate-400">Connect</h3>
-              <p class="mt-5 text-sm text-slate-300">Code and work history.</p>
-              <div class="mt-6 flex gap-4">
-                <a href="https://github.com/ColinMcArthur85" class="social-btn" aria-label="GitHub">
-                  <svg class="icon boop" aria-hidden="true" focusable="false">
-                    <use href="./assets/icons/sprite.svg#github"></use>
-                  </svg>
-                </a>
-                <a href="https://www.linkedin.com/in/colin-mcarthur-331a5834a/" class="social-btn" aria-label="LinkedIn">
-                  <svg class="icon boop" aria-hidden="true" focusable="false">
-                    <use href="./assets/icons/sprite.svg#linkedin"></use>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Colin McArthur. All rights reserved.</p>
-          <p>Currently shipping from sunny Peachland, BC Canada</p>
-        </div>
-      </div>
-    </footer>
-    <script type="module" src="./js/orb-anim.js"></script>
-    <script type="module" src="./js/components/boop.js"></script>
-    <script type="module" src="./js/components/sketch-sprite.js"></script>
-    <script type="module" src="./js/components/header.js"></script>
-    <script type="module" src="./js/components/ui.js"></script>
-    <script type="module" src="./js/renderers/features-renderer.js"></script>
-    <script type="module" src="./js/renderers/builds-renderer.js"></script>
-    <script type="module" src="./js/modules/terminal-typing.js"></script>
-    <script type="module" src="./js/modules/contact-form.js"></script>
-    <script type="module" src="./js/scripts.js"></script>
-  </body>
-</html>
+<section>
+  <h2>Get in touch <sketch-sprite icon="music-note" size="44"></sketch-sprite></h2>
+  <p>Open to remote Forward-Deployed AI Engineer and AI implementation roles, and to contract work building AI agents, MCP integrations and helpdesk AI. Email me or use the form. No scheduling links: I work in writing.</p>
+  <p class="actions"><a class="btn" href="/pages/contact">Use the form</a> <a class="btn-line" href="mailto:hello@colinmcarthur.com">Email me</a></p>
+</section>
