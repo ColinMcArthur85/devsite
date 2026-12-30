@@ -1,0 +1,37 @@
+sketch-sprite {
+  display: inline-block;
+  width: var(--sketch-size, 32px);
+  height: var(--sketch-size, 32px);
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+sketch-sprite > svg {
+  display: block;
+  width: calc(100% * var(--sketch-frames, 4));
+  max-width: none;
+  height: 100%;
+  animation: sketch-boil var(--sketch-duration, 0.667s) steps(var(--sketch-frames, 4), jump-none) infinite;
+}
+
+.sketch-accent {
+  fill: var(--sketch-accent, #faff3c);
+}
+
+/* Outlines are white in dark mode, and yellow washes out next to white */
+.dark .sketch-accent {
+  fill: var(--sketch-accent-dark, #ff2ba6);
+}
+
+/* Ends on the last frame, not past it: 4 frames stop at -75% */
+@keyframes sketch-boil {
+  to {
+    transform: translateX(calc(-100% + 100% / var(--sketch-frames, 4)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  sketch-sprite > svg {
+    animation: none;
+  }
+}
