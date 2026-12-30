@@ -1,24 +1,24 @@
 import { defineConfig } from "vite";
 import { resolve } from "path";
-import tailwindcss from "@tailwindcss/vite";
+import workspaceShell from "./scripts/workspace_shell.mjs";
+
+const page = (name) => resolve(__dirname, `src/pages/${name}.html`);
 
 export default defineConfig({
   root: "src",
   publicDir: "../public",
-  plugins: [tailwindcss()],
+  plugins: [workspaceShell({ templateDir: resolve(__dirname, "src/workspace") })],
   build: {
     outDir: "../dist",
     emptyOutDir: true,
     rollupOptions: {
       input: {
         main: resolve(__dirname, "src/index.html"),
-        projects: resolve(__dirname, "src/pages/projects.html"),
-        about: resolve(__dirname, "src/pages/about.html"),
-        contact: resolve(__dirname, "src/pages/contact.html"),
-        resume: resolve(__dirname, "src/pages/resume.html"),
-        skills: resolve(__dirname, "src/pages/skills.html"),
-        "projects/api/image_search/index": resolve(__dirname, "src/projects/api/image_search/index.html"),
-        showcase: resolve(__dirname, "src/pages/showcase.html"),
+        work: page("work"),
+        about: page("about"),
+        resume: page("resume"),
+        contact: page("contact"),
+        closet: page("closet"),
       },
     },
   },

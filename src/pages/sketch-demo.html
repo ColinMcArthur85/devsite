@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Sketch icon demo</title>
+    <!-- Dev only: this page is not a build input in vite.config.mjs, so it never ships. -->
+    <style>
+      body {
+        margin: 0;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+        color: #ececee;
+        background: #0b0b0d;
+      }
+      main {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px 24px;
+      }
+      h1 {
+        margin: 0 0 24px;
+        font-size: 28px;
+      }
+      .panels {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+        gap: 20px;
+      }
+      section {
+        padding: 24px;
+        border-radius: 20px;
+        color: #ececee;
+        background: #19191c;
+      }
+      section.light {
+        color: #1f1c24;
+        background: #f7f3ea;
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 18px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th {
+        font-weight: 500;
+        text-align: left;
+        white-space: nowrap;
+      }
+      td {
+        height: 116px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sketch icons</h1>
+      <div class="panels" id="panels"></div>
+    </main>
+    <script type="module">
+      import "../js/components/sketch-sprite.js";
+
+      const SIZES = [32, 56, 96];
+      const ICONS = { guitar: "Guitar", metronome: "Metronome", "music-note": "Music note" };
+      const PANELS = [
+        { title: "Dark", className: "dark" },
+        { title: "Light", className: "light" },
+      ];
+
+      document.getElementById("panels").innerHTML = PANELS.map(
+        ({ title, className }) => `
+          <section class="${className}">
+            <h2>${title}</h2>
+            <table>
+              <tr><th scope="col">Icon</th>${SIZES.map((size) => `<th scope="col">${size} px</th>`).join("")}</tr>
+              ${Object.entries(ICONS)
+                .map(([icon, name]) => `<tr><th scope="row">${name}</th>${SIZES.map((size) => `<td><sketch-sprite icon="${icon}" size="${size}" label="${name}"></sketch-sprite></td>`).join("")}</tr>`)
+                .join("")}
+            </table>
+          </section>`,
+      ).join("");
+    </script>
+  </body>
+</html>

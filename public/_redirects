@@ -1,0 +1,7 @@
+/pages/projects.html          /pages/work  301
+/pages/projects               /pages/work  301
+/pages/skills.html            /            301
+/pages/skills                 /            301
+/pages/showcase.html          /pages/work  301
+/pages/showcase               /pages/work  301
+/projects/api/image_search/*  /pages/work  301

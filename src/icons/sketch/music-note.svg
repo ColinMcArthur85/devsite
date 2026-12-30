@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Two beamed eighth notes with an accent beam. -->
+  <path d="M37 26 L58 20 L80 14 L80 30 L58 36 L37 42 Z" data-accent="" />
+  <path d="M37 26 L58 20 L80 14 L80 30 L58 36 L37 42 Z" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M37 26 L37 50 L37 76" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M80 14 L80 40 L80 67" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 78 C10 63 38 62 38 75 C38 91 13 93 12 78 Z" />
+  <path d="M55 69 C53 54 81 53 81 66 C81 82 56 84 55 69 Z" />
+</svg>

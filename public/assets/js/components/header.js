@@ -39,9 +39,9 @@
             const basePath = "{{BASE_PATH}}"; // placeholder; replaced later
             return `<ul class="mt-16 flex flex-1 flex-col items-center justify-center gap-8 text-center">
         <li><a href="${basePath}index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="${basePath}pages/work.html" class="mobile-nav-link">Work</a></li>
         <li><a href="${basePath}pages/about.html" class="mobile-nav-link">About</a></li>
-        <li><a href="${basePath}pages/skills.html" class="mobile-nav-link">Skills</a></li>
-        <li><a href="${basePath}pages/projects.html" class="mobile-nav-link">Projects</a></li>
+        <li><a href="${basePath}pages/resume.html" class="mobile-nav-link">Résumé</a></li>
         <li><a href="${basePath}pages/contact.html" class="mobile-nav-link">Contact</a></li>
       </ul>`;
           });
@@ -91,9 +91,9 @@
           if (mobileUl && mobileUl.querySelectorAll("li").length === 0) {
             const items = [
               { href: basePath + "index.html", label: "Home" },
+              { href: basePath + "pages/work.html", label: "Work" },
               { href: basePath + "pages/about.html", label: "About" },
-              { href: basePath + "pages/skills.html", label: "Skills" },
-              { href: basePath + "pages/projects.html", label: "Projects" },
+              { href: basePath + "pages/resume.html", label: "Résumé" },
               { href: basePath + "pages/contact.html", label: "Contact" },
             ];
             items.forEach((item) => {

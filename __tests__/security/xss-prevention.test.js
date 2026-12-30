@@ -6,7 +6,6 @@
  */
 
 import { escapeHtml, stripTags, sanitizeText, sanitizeForUrl } from "../../src/js/utils/sanitize.js";
-import { validateQuery } from "../../functions/api/unsplash-helpers.js";
 import { sanitizeFormData, validateName, validateEmail, validateMessage } from "../../src/js/modules/contact-form-validation.js";
 
 // OWASP XSS Filter Evasion Cheat Sheet vectors
@@ -101,37 +100,6 @@ describe("XSS Prevention - sanitize.js utilities", () => {
         // Check for no raw tags
         expect(sanitized).not.toMatch(/<[a-zA-Z]/);
       });
-    });
-  });
-});
-
-describe("XSS Prevention - Search Inputs", () => {
-  describe("validateQuery", () => {
-    test("strips script tags from search queries", () => {
-      const result = validateQuery('<script>alert("XSS")</script>search term');
-      if (result.valid) {
-        expect(result.sanitized).not.toContain("<script>");
-        expect(result.sanitized).toBe("search term");
-      }
-    });
-
-    test("strips img tags from search queries", () => {
-      const result = validateQuery("<img src=x onerror=alert(1)>cats");
-      if (result.valid) {
-        expect(result.sanitized).not.toContain("<img");
-      }
-    });
-
-    test("handles multiple XSS attempts in single query", () => {
-      const result = validateQuery("<script>a</script><img src=x>dogs<svg onload=b>");
-      if (result.valid) {
-        expect(result.sanitized).toBe("dogs");
-      }
-    });
-
-    test("rejects query that becomes empty after sanitization", () => {
-      const result = validateQuery("<script>alert(1)</script>");
-      expect(result.valid).toBe(false);
     });
   });
 });

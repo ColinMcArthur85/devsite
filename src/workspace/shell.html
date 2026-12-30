@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <meta name="color-scheme" content="dark" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    {{robots}}
+    <link rel="canonical" href="{{url}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{url}}" />
+    <meta property="og:image" content="https://colinmcarthur.com/assets/images/hero/hero-image-01.png" />
+    <meta property="og:site_name" content="Colin McArthur" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{title}}" />
+    <meta name="twitter:description" content="{{description}}" />
+    <meta name="twitter:image" content="https://colinmcarthur.com/assets/images/hero/hero-image-01.png" />
+    <script type="application/ld+json">
+      {{schema}}
+    </script>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+    <link rel="stylesheet" href="/styles/workspace.css" />
+  </head>
+  <body class="dark" data-page="{{page}}">
+    <a class="skip" href="#page">Skip to the page</a>
+
+    <header class="phone-bar">
+      <span class="avatar"><img src="/assets/images/sprites/base.webp" alt="" width="38" height="38" /></span>
+      <span class="who">
+        <strong>Colin McArthur</strong>
+        <span>Forward-Deployed AI Engineer</span>
+      </span>
+      <button type="button" class="btn-line" id="open-menu" aria-controls="side" aria-expanded="false">Menu</button>
+    </header>
+
+    <aside class="side" id="side" aria-label="Files">
+      <div class="side-top">
+        <span class="avatar"><img src="/assets/images/sprites/base.webp" alt="Colin McArthur" width="48" height="48" /></span>
+        <span class="who">
+          <strong>Colin McArthur</strong>
+          <span>Forward-Deployed AI Engineer</span>
+        </span>
+        <button type="button" class="btn-soft" id="close-menu">Close</button>
+      </div>
+      <nav aria-label="Main">
+        <span class="drive" aria-hidden="true">C:\colin</span>
+        <ul class="tree">
+          <li><a href="/" data-file="readme.txt" aria-label="readme.txt, Home">readme.txt</a></li>
+          <li>
+            <a href="/pages/work" class="dir" data-folder="work" aria-label="work folder, Work" aria-expanded="true">
+              <svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M3 1L7 5L3 9" /></svg>
+              work
+            </a>
+            <ul>
+              <li>
+                <a href="/pages/work#nerdlock-ohms" data-file="nerdlock.exe">
+                  nerdlock.exe
+                  <span>Ticket investigator</span>
+                </a>
+              </li>
+              <li>
+                <a href="/pages/work#help-center" data-file="helpdocs.exe">
+                  helpdocs.exe
+                  <span>Help center + videos</span>
+                </a>
+              </li>
+              <li>
+                <a href="/pages/work#ticket-to-ship" data-file="shipit.bat">
+                  shipit.bat
+                  <span>Ticket to ship</span>
+                </a>
+              </li>
+              <li>
+                <a href="/pages/work#onboarding-replies" data-file="onboard.exe">
+                  onboard.exe
+                  <span>Onboarding replies</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="/pages/about" data-file="about.txt" aria-label="about.txt, About">about.txt</a></li>
+          <li><a href="/pages/resume" data-file="resume.txt" aria-label="resume.txt, Résumé">resume.txt</a></li>
+          <li><a href="/pages/contact" data-file="contact.txt" aria-label="contact.txt, Contact">contact.txt</a></li>
+          <li class="needs-js">
+            <button type="button" class="dir" data-folder="games" aria-expanded="false">
+              <svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M3 1L7 5L3 9" /></svg>
+              games
+            </button>
+            <ul hidden>
+              <li><button type="button" data-game="aztec.exe">aztec.exe</button></li>
+              <li><button type="button" data-game="lair.exe">lair.exe</button></li>
+              <li><button type="button" data-game="tdrive.exe">tdrive.exe</button></li>
+              <li><button type="button" data-game="lemmings.exe">lemmings.exe</button></li>
+              <li><button type="button" data-game="dune2.exe">dune2.exe</button></li>
+              <li>
+                <a href="/pages/closet" data-file="closet.exe">
+                  closet.exe
+                  <span>Avaguitar's clothes</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <p class="side-foot">
+        Peachland, BC. Pacific time.
+        <br />
+        <a href="mailto:hello@colinmcarthur.com">hello@colinmcarthur.com</a>
+      </p>
+    </aside>
+
+    <section class="chat" id="chat" aria-label="Ask Colin's site">
+      <canvas id="picks" aria-hidden="true"></canvas>
+      <div class="log-scroll">
+        <div class="log-inner">
+          <div class="greeting">
+            <h2>Hi, I'm Colin's site. Ask me about his work.</h2>
+            <p>I answer from his résumé and case studies. If it isn't in there, I'll say so.</p>
+          </div>
+          <div id="limit" role="status"></div>
+          <div class="starters" id="starters"></div>
+          <div class="log" id="log" role="log" aria-label="Conversation"></div>
+        </div>
+      </div>
+      <div class="dock">
+        <div class="stage" id="stage">
+          <div class="amp" data-hit="amp"></div>
+          <div class="cable"></div>
+          <div class="mc-root" data-side="left">
+            <button type="button" class="mc" aria-label="Avaguitar. Press and hold to throw guitar picks"></button>
+            <div class="mc-say" aria-live="polite"></div>
+          </div>
+        </div>
+        <form class="prompt" id="prompt">
+          <span class="path" id="path" aria-hidden="true">C:\colin&gt;</span>
+          <label class="visually-hidden" for="ask">Ask about Colin</label>
+          <input id="ask" name="ask" placeholder="Ask about my work" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="300" />
+          <button type="submit" class="btn">Ask</button>
+        </form>
+        <div class="chips" id="chips"></div>
+      </div>
+    </section>
+
+    <button type="button" class="scrim" id="scrim" aria-label="Close file" tabindex="-1"></button>
+    <main class="file" id="file">
+      <div class="file-bar">
+        <span class="file-name" id="file-name">{{file}}</span>
+        <button type="button" class="btn-line needs-js" id="widen" aria-pressed="false">Read wider</button>
+        <button type="button" class="btn-soft needs-js" id="close-file">Ask me something</button>
+      </div>
+      <article class="page" id="page" tabindex="-1" data-page="{{page}}" data-file="{{file}}">{{content}}</article>
+      <footer class="foot">
+        <strong>Colin McArthur</strong>
+        <p>Forward-deployed AI engineer. I find the real problem, point AI at it, and check what ships.</p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/pages/work">Work</a></li>
+          <li><a href="/pages/about">About</a></li>
+          <li><a href="/pages/resume">Résumé</a></li>
+          <li><a href="/pages/contact">Contact</a></li>
+        </ul>
+        <p class="tagline">Building with AI from sunny Peachland, BC.</p>
+      </footer>
+    </main>
+    <script type="module" src="/js/workspace/main.js"></script>
+  </body>
+</html>

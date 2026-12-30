@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Outline, accent base, swinging arm with its weight. -->
+  <path d="M24 68 L50 69 L76 68 L81 90 L50 91 L19 90 Z" data-accent="" />
+  <path d="M37 14 L50 12 L63 14 L70 42 L76 68 L81 90 L50 91 L19 90 L24 68 L30 42 Z" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24 68 L50 69 L76 68" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 68 L62 41 L78 8" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M57 30 L70 36 L65 47 L52 41 Z" />
+  <path d="M40 28 L46 28" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M37 42 L43 42" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M34 56 L40 56" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
