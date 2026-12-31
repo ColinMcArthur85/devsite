@@ -5,6 +5,9 @@ const BEAT_MS = 200;
 const NAP_AFTER = 150; // beats, 30 seconds
 const BLINK_EVERY = 19;
 const RIFF_BEATS = 40;
+const WAVE_BEATS = 9;
+const FIDGET_EVERY = 25; // beats, 5 seconds
+const FIDGETS = ["look", "wave", "look", "riff"];
 const POST_AFTER = 18;
 const RAPID_FIRE_MS = 110;
 const RAPID_FIRE_POWER = 0.45;
@@ -17,6 +20,8 @@ const POKES = ["Hi! Ask me something.", "Psst. Type DIR.", "I check his work. He
 const ARM_RIGHT = { down: -8, hold: -82, wave1: -128, wave2: -104, type: 28, up: -165 };
 const ARM_LEFT = { up: 165, type: -28 };
 
+/** Touch screens have no mouse for his eyes to follow, so he keeps himself busy there. */
+const isTouch = () => window.matchMedia("(hover: none)").matches;
 export const prefersStill = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export class Mascot {
@@ -52,7 +57,7 @@ export class Mascot {
   act(item, x, say, arms) {
     this.idle = 1;
     this.riff = 0;
-    this.waves = arms === "wave" && !prefersStill() ? 9 : 0;
+    this.waves = arms === "wave" && !prefersStill() ? WAVE_BEATS : 0;
     this.steps = x !== this.pose.x && !prefersStill() ? 5 : 0;
     this.unpost();
     this.pose = { item, x, say, arms: arms === "wave" ? "wave1" : arms || (item && item !== "huh" ? "hold" : "down") };
@@ -117,10 +122,31 @@ export class Mascot {
     this.bubble.hidden = !say;
   }
 
+  /** Something small to do while nobody is touching him. */
+  fidget(kind) {
+    const { item, arms } = this.pose;
+    if (this.draft || this.postSpot || this.riff || item || arms !== "down") return;
+    if (kind === "wave") this.waves = WAVE_BEATS;
+    else if (kind === "riff") this.play();
+    else {
+      this.glance = this.glance === 3 ? -3 : 3;
+      this.button.style.setProperty("--eyes", `${this.glance}px`);
+    }
+  }
+
+  /** Wake up and wave when he comes back into view. */
+  greet() {
+    this.wake();
+    this.riff = 0;
+    this.button.dataset.play = "";
+    if (!prefersStill()) this.fidget("wave");
+  }
+
   beat() {
     if (prefersStill()) return;
     this.idle++;
     const napping = this.idle > NAP_AFTER;
+    if (!napping && this.idle % FIDGET_EVERY === 0 && isTouch()) this.fidget(FIDGETS[(this.idle / FIDGET_EVERY - 1) % FIDGETS.length]);
     this.button.toggleAttribute("data-shut", napping || this.idle % BLINK_EVERY === 0);
     if (this.idle === NAP_AFTER + 1 && !this.draft) {
       this.pose = { ...this.pose, item: "", arms: "down", say: "zzz" };

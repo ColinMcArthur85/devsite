@@ -12,6 +12,8 @@ import { fileByName, NO_MEMORY, ROOT, WORK } from "./files.js";
 import { Router } from "./router.js";
 
 const PHONE = window.matchMedia("(max-width: 1099px)");
+const FADE_MS = 180;
+const PRELOAD_AFTER_MS = 1500;
 const $ = (selector) => document.querySelector(selector);
 const body = document.body;
 const els = {
@@ -123,7 +125,14 @@ const router = new Router({
     mascot.unpost();
     setUpPage(opened);
     record(`file:${opened.file}`);
+    if (opened.changed && body.dataset.sheet === "file" && !prefersStill()) els.article.animate?.({ opacity: [0, 1] }, FADE_MS);
     setSheet("file");
+  },
+  isPhone: () => PHONE.matches,
+  isClosed: () => PHONE.matches && body.dataset.sheet !== "file",
+  onClose() {
+    setSheet("");
+    mascot.greet();
   },
 });
 const openFile = (url, options) => router.open(url, options);
@@ -230,7 +239,8 @@ document.addEventListener("keydown", (e) => {
 });
 function closeSheet() {
   const wasMenu = body.dataset.sheet === "menu";
-  setSheet("");
+  if (wasMenu) setSheet("");
+  else router.close();
   if (PHONE.matches) (wasMenu ? $("#open-menu") : els.chat.querySelector(".mc")).focus({ preventScroll: true });
 }
 
@@ -249,6 +259,13 @@ setFolder(landingFile !== "work" && landing === "work" ? WORK : ROOT);
 setUpPage({ file: landingFile, page: landing, target: landingTarget });
 setWide(landing !== "home");
 setSheet(landing === "home" ? "" : "file");
-if (landingTarget) landingTarget.scrollIntoView();
+router.start(landing !== "home");
+if (landingTarget) {
+  router.scrollTo(landingTarget);
+  // The web font changes the line breaks above the target, so line it up again unless the visitor has scrolled.
+  const landedAt = els.file.scrollTop;
+  document.fonts?.ready.then(() => els.file.scrollTop === landedAt && landingTarget.isConnected && router.scrollTo(landingTarget));
+}
+setTimeout(() => router.preload(["/", "/pages/work", "/pages/about", "/pages/resume", "/pages/contact", "/pages/closet"]), PRELOAD_AFTER_MS);
 mascot.act("", 62, "I'm Avaguitar. Hold me down!", "wave");
 record(...closet.startEvents, ...(landing === "home" ? [] : [`file:${landingFile}`]));
