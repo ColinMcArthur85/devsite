@@ -1195,17 +1195,21 @@ html:not(.js) :is(.chat, .needs-js) {
   }
 
   /* The files list covers the screen, the open file slides up over the chat. */
+  .js :is(.side, .file, .log-scroll) {
+    overscroll-behavior: contain;
+  }
   .js .side {
     position: fixed;
     inset: 0;
-    z-index: 30;
+    z-index: 18;
     visibility: hidden;
   }
   .js .file {
     position: fixed;
     inset: auto 0 0;
     z-index: 20;
-    max-height: 88dvh;
+    height: 88vh;
+    height: 88dvh;
     overflow-y: auto;
     border-radius: 26px 26px 0 0;
     background: var(--panel);
@@ -1214,11 +1218,13 @@ html:not(.js) :is(.chat, .needs-js) {
     transform: translateY(100%);
   }
   .js body[data-sheet="menu"] .side,
-  .js body[data-sheet="file"] .file {
+  .js body[data-sheet="file"] .file,
+  .js body:not([data-sheet], [data-page="home"]) .file {
     visibility: visible;
     transform: none;
   }
-  .js body[data-sheet="file"] .scrim {
+  .js body[data-sheet="file"] .scrim,
+  .js body:not([data-sheet], [data-page="home"]) .scrim {
     display: block;
     position: fixed;
     inset: 0;
@@ -1263,6 +1269,10 @@ html:not(.js) :is(.chat, .needs-js) {
     transition:
       transform 0.28s ease-out,
       visibility 0.28s;
+  }
+  /* The list stays put until the file has slid over it. */
+  .js body[data-sheet="file"] .side {
+    transition: visibility 0s 0.28s;
   }
 }
 @media (max-width: 640px) {
